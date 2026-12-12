@@ -1,0 +1,9 @@
+{
+  "Force_N": 6050.0,
+  "E_GPa": 71.7,
+  "Thickness_mm": 2.5,
+  "selected_scalar_ml": "gaussian_process",
+  "selected_field_ml": "pod_gaussian_process",
+  "scalar_extrapolation": false,
+  "field_extrapolation": false
+}

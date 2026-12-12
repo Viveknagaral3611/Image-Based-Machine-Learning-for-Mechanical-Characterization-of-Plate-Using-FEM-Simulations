@@ -1,0 +1,16 @@
+{
+  "features": [
+    "Force_N",
+    "E_GPa",
+    "Thickness_mm"
+  ],
+  "old_root": "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/Collected_Datasets_50",
+  "new_root": "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/Expanded_Dataset_125",
+  "original_doe_recovery_confirmed": false,
+  "compatibility_confirmed": true,
+  "split_by": "normalized_load",
+  "load_group_tolerance": 0.02,
+  "expected_cases": 175,
+  "usable_cases": 175,
+  "note": "Reports assess one combined grouped holdout. This is not an independent comparison with the old trained model."
+}

@@ -1,0 +1,4 @@
+model,selected_ml,Force_N,E_GPa,Thickness_mm,predicted_Umax_mm
+physics_scaling,False,6050.0,71.7,2.5,0.08393184328396543
+polynomial_ridge,False,6050.0,71.7,2.5,0.08305809829628605
+gaussian_process,True,6050.0,71.7,2.5,0.08393175337541144

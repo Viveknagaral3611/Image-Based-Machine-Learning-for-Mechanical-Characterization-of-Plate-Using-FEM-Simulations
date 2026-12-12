@@ -1,0 +1,26 @@
+{
+  "original_folder": "/content/drive/MyDrive/MAE551_Final_Project/Collected_Datasets_50",
+  "expanded_folder": "/content/drive/MyDrive/MAE551_Final_Project/Expanded_Dataset_125",
+  "original_metadata_file": "",
+  "expanded_metadata_file": "/content/drive/MyDrive/MAE551_Final_Project/Expanded_Dataset_125/dataset_metadata.csv",
+  "results_parent": "/content/drive/MyDrive/MAE551_Final_Project/MLxFEA_Results_v3",
+  "confirm_compatible": true,
+  "recover_original_doe": true,
+  "split_by": "normalized_load",
+  "load_group_tolerance": 0.02,
+  "seed": 42,
+  "release": "3.0-colab-fixed",
+  "source_hashes": {
+    "model_engine.py": "d26a648b9d912f44655939efdd4f53b4af6472e7e3d387471c12906af6f0ebd9",
+    "combined_model.py": "0acb0ce6b5451181f73f99f825bd6a7e422b9025344f061107f774a61a7a36a3",
+    "colab_support.py": "11ac6df7ea16b84dfb2628fe469dd2531171dc8bcfaedac14268b96d585f5f4c"
+  },
+  "source_logs": {
+    "Original50": "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/Collected_Datasets_50/DesignPointsLog_Initial_50_Datasets.xlsx",
+    "Expanded125": "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/Expanded_Dataset_125/dataset_metadata.csv"
+  },
+  "normalized_logs": {
+    "Original50": "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/Original50_metadata_normalized.csv",
+    "Expanded125": "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/Expanded125_metadata_normalized.csv"
+  }
+}

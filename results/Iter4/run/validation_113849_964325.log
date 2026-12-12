@@ -1,0 +1,16 @@
+COMMAND: ["/usr/bin/python3", "/tmp/mlxfea_v3_xasnilwi/combined_model.py", "--mode", "validate", "--output", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/validation_113849_964325", "--old", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/Collected_Datasets_50", "--new", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/Expanded_Dataset_125", "--old-log", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/Original50_metadata_normalized.csv", "--new-log", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/Expanded125_metadata_normalized.csv", "--confirm-compatible", "--non-interactive", "--split-by", "normalized_load", "--load-group-tolerance", "0.02", "--seed", "42"]
+Validating Original50_Run_001 (50 arrays in this dataset)
+Validating Original50_Run_025 (50 arrays in this dataset)
+Validating Original50_Run_050 (50 arrays in this dataset)
+Validating Expanded125_Run_001 (125 arrays in this dataset)
+Validating Expanded125_Run_025 (125 arrays in this dataset)
+Validating Expanded125_Run_050 (125 arrays in this dataset)
+Validating Expanded125_Run_075 (125 arrays in this dataset)
+Validating Expanded125_Run_100 (125 arrays in this dataset)
+Validating Expanded125_Run_125 (125 arrays in this dataset)
+
+Usable cases: {'Expanded125': 125, 'Original50': 50} Total: 175
+
+Finished. Results: /content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/validation_113849_964325
+
+EXIT STATUS: 0

@@ -1,0 +1,37 @@
+COMMAND: ["/usr/bin/python3", "/tmp/mlxfea_v3_xasnilwi/combined_model.py", "--mode", "train", "--output", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/training_113902_101121", "--old", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/Collected_Datasets_50", "--new", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/Expanded_Dataset_125", "--old-log", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/Original50_metadata_normalized.csv", "--new-log", "/content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/Expanded125_metadata_normalized.csv", "--confirm-compatible", "--non-interactive", "--split-by", "normalized_load", "--load-group-tolerance", "0.02", "--seed", "42"]
+Validating Original50_Run_001 (50 arrays in this dataset)
+Validating Original50_Run_025 (50 arrays in this dataset)
+Validating Original50_Run_050 (50 arrays in this dataset)
+Validating Expanded125_Run_001 (125 arrays in this dataset)
+Validating Expanded125_Run_025 (125 arrays in this dataset)
+Validating Expanded125_Run_050 (125 arrays in this dataset)
+Validating Expanded125_Run_075 (125 arrays in this dataset)
+Validating Expanded125_Run_100 (125 arrays in this dataset)
+Validating Expanded125_Run_125 (125 arrays in this dataset)
+
+Usable cases: {'Expanded125': 125, 'Original50': 50} Total: 175
+
+Split: {'train': 85, 'validation': 55, 'test': 35}
+Training scalar: physics_scaling
+Training scalar: polynomial_ridge
+Training scalar: gaussian_process
+
+Scalar test comparison:
+            model  selected_ml       MAE_mm      RMSE_mm  MAPE_percent  MaxError_percent       R2
+ physics_scaling        False 3.406117e-09 4.362138e-09      0.000003          0.000007 1.000000
+polynomial_ridge        False 8.621155e-03 1.097694e-02     11.678565         51.655696 0.930612
+gaussian_process         True 9.446921e-07 1.263404e-06      0.001709          0.011843 1.000000
+Training displacement fields: physics_field
+Training displacement fields: pod_ridge
+Training displacement fields: pod_gaussian_process
+
+Field test comparison:
+                model  material_component_RMSE_mm  mean_field_L2_percent  worst_field_L2_percent  mean_grid_peak_error_percent  worst_grid_peak_error_percent
+       physics_field                1.275405e-09               0.000002                0.000003                      0.000002                       0.000006
+           pod_ridge                4.622647e-03              11.678564               51.655676                     11.678565                      51.655672
+pod_gaussian_process                5.314331e-07               0.001714                0.011872                      0.001714                       0.011877
+
+Finished. Results: /content/drive/.shortcut-targets-by-id/1ObhmDUG1-RANqLCfIOS0Kr43RgGrnEqf/MAE551_Final_Project/MLxFEA_Results_v3/Colab_run_20261202_113846_619800_UTC/training_113902_101121
+For a prediction: rerun this script and choose option 2.
+
+EXIT STATUS: 0

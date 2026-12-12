@@ -11,7 +11,7 @@ The study assumes a fixed geometry, support and loading configuration, and Poiss
 
 [Open the Iter4 notebook in Colab](https://colab.research.google.com/github/Viveknagaral3611/Image-Based-Machine-Learning-for-Mechanical-Characterization-of-Plate-Using-FEM-Simulations/blob/main/notebooks/MLxFEA_Iter4.ipynb) · [View the notebook on GitHub](notebooks/MLxFEA_Iter4.ipynb)
 
-1. Put both dataset folders in your Google Drive. Use a **CPU runtime** in Colab and run Steps 1–2 to mount Drive and install the notebook's Python dependencies.
+1. Use the bundled datasets described below, or keep your own copies in Google Drive. Use a **CPU runtime** in Colab and run Steps 1–2 to mount Drive and install the notebook's Python dependencies.
 2. In Step 3, set `ORIGINAL_FOLDER`, `EXPANDED_FOLDER`, and `RESULTS_PARENT`. Set the metadata file paths if your filenames differ from the notebook defaults. Review the assumptions before confirming that the datasets are compatible.
 3. Run Steps 4–9 in order to load the embedded code, check all cases, validate the arrays, train the models, and compare predictions with held-out ANSYS results.
 4. For a new prediction, enter force, modulus, and thickness in Step 10 and set `PREDICTIONS_PARENT`. The notebook uses the model from the current run or an existing `displacement_model.joblib` file you specify.
@@ -24,7 +24,7 @@ The study uses **175 simulation cases** across **Original50** (50 cases at 2.5 m
 - A metadata CSV or ANSYS design-point log that maps each run to force, modulus, and thickness. A prepared CSV can use `Run`, `Force_N`, `E_GPa`, and `Thickness_mm`, plus optional `ANSYS_Umax_mm` and `ArrayFile`. When a peak is missing from the log, the workflow uses the raw nodal peak when available or the gridded peak.
 - Raw ANSYS nodal CSV exports in `raw_fields/` when available. The code uses these to check coordinate bounds and recover missing nodal peaks.
 
-The repository contains the notebook and Python source. To reproduce the reported run, supply the two study datasets separately. The notebook embeds the modules under [src/](src/) so it can run directly in Colab with access to the data.
+The repository includes the **final 175-case datasets** under [data/](data/README.md) and the **archived Iter4 results and models** under [results/Iter4/](results/Iter4/README.md). Raw nodal CSVs, processed arrays, and final normalized metadata are supplied for both datasets. The notebook embeds the modules under [src/](src/) so it can run directly in Colab with access to the data. Source checksums and provenance are listed in [FINAL_ARTIFACTS.csv](FINAL_ARTIFACTS.csv).
 
 ## Models and evaluation
 
@@ -46,3 +46,26 @@ These results measure agreement with held-out ANSYS simulations. Predictions out
 ## Outputs
 
 Each run writes metadata and validation reports, metric CSVs, parity plots, displacement contour comparisons, and evaluation and deployment models to a timestamped Drive folder. Predictions produce a peak summary CSV, full-field NumPy arrays and contour plots, and a JSON summary.
+
+## Use the bundled datasets in Colab
+
+After running notebook Steps 1–2, clone the repository in a new code cell:
+
+```python
+!git clone --depth 1 https://github.com/Viveknagaral3611/Image-Based-Machine-Learning-for-Mechanical-Characterization-of-Plate-Using-FEM-Simulations.git /content/MLxFEA
+```
+
+In Step 3, use these dataset paths and keep the recorded split settings for a comparable evaluation:
+
+```python
+PROJECT_FOLDER = "/content/MLxFEA/data"
+ORIGINAL_FOLDER = "/content/MLxFEA/data/Original50"
+EXPANDED_FOLDER = "/content/MLxFEA/data/Expanded125"
+ORIGINAL_METADATA_FILE = "/content/MLxFEA/data/Original50/metadata.csv"
+EXPANDED_METADATA_FILE = "/content/MLxFEA/data/Expanded125/metadata.csv"
+RESULTS_PARENT = "/content/drive/MyDrive/MLxFEA_New_Runs"
+```
+
+The included data and archived outputs total approximately 427 MB before Git compression. Only the final study datasets and Iter4 output run are included. The saved source files retain their original bytes and their archived absolute Colab paths; new runs should use the paths above.
+
+For local validation, training, and prediction commands, see the [dataset guide](data/README.md) and [Iter4 results guide](results/Iter4/README.md). The original notebook and Python modules are unchanged.
